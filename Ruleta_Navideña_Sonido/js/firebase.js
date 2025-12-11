@@ -1,0 +1,1 @@
+var firebaseConfig={apiKey:'TU_API_KEY',authDomain:'TU.firebaseapp.com',databaseURL:'https://TU-default-rtdb.firebaseio.com',projectId:'TU'};firebase.initializeApp(firebaseConfig);
